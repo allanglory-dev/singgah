@@ -1,0 +1,13 @@
+# Dependensi
+node_modules/
+
+# Rahasia dan pengaturan lokal
+.env
+.env.*
+
+# Hasil build
+dist/
+
+# Berkas sistem
+Thumbs.db
+.DS_Store
