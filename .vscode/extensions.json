@@ -1,0 +1,10 @@
+{
+  // Dua spasi per tingkat indentasi, kebiasaan umum di proyek JavaScript.
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  // Setiap berkas diakhiri satu baris kosong dan tanpa spasi di ujung baris.
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  // Berkas baru selalu UTF-8.
+  "files.encoding": "utf8"
+}
