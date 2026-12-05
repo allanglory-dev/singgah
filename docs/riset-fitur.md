@@ -41,3 +41,10 @@
 - Wajib: daftar pesanan saya
 - Penting: batalkan pesanan
 - Tambahan: ubah tanggal menginap
+
+## Catatan Teknis
+
+- Elemen kotak tujuan: memakai input
+- Elemen label: tidak ada label, tetapi input punya aria-label
+- Permintaan saat mengetik 5 huruf: 2 permintaan, lebih sedikit dari satu per huruf
+- Tampilan ukuran ponsel: kolom tujuan dan tanggal jadi bertumpuk ke bawah
